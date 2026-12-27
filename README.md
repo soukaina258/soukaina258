@@ -10,7 +10,7 @@
 <a href="mailto:soukainasbai77@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="36" alt="Email"></picture></a>
 </p>
 
-<a href="https://smartgestion.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smartgestion-dark.svg"><img src="assets/smartgestion-light.svg" width="100%" alt="SmartGestion: your business, in one place. Its dashboard shows revenue, expenses, orders and stock."></picture></a>
+<a href="https://smartgestion.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smartgestion-dark.svg"><img src="assets/smartgestion-light.svg" width="100%" alt="SmartGestion: your business, in one place. Loose shop notes come together into its dashboard, which shows revenue, expenses, orders and stock."></picture></a>
 
 **SmartGestion is my own management software for Moroccan businesses.** Sales, invoices, stock, purchasing and expenses live in one place, in French, Arabic and English. I designed and built the product and its website.
 
