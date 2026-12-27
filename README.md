@@ -1,43 +1,28 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg"><img src="assets/signature-light.svg" width="100%" alt="Soukaina, spelled by eight product cartons that sort themselves by expiry date"></picture>
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Soukaina!;" />
-</h1>
-<h3 align="center">A passionate software developer from Morocco</h3>
-<br/>
+# Software that keeps the numbers right
 
+I'm Soukaina, a full-stack developer in Rabat, Morocco. I build business software end to end: the screens, the database, and the desktop app around them.
 
-<div align="center">
- 
- 👩🏻‍💻 Software Engineer sharing about my journey and learnings in **tech**
- 
- 🌱 I’m currently learning **React, Three.js, MERN**
+<a href="https://soukainasbai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/soukaina-sbai-6a6b1a206/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
+<a href="https://smartgestion.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-site-dark.svg"><img src="assets/button-site-light.svg" height="36" alt="SmartGestion website"></picture></a>
 
-💬 Ask me about **Javascript, Laravel, React... or anything [here](https://github.com/soukaina258/soukaina258/issues)**
+## SmartGestion
 
-⚡ Fun fact **JavaScript was created in just 10 days! 🚀💻**
+<a href="https://smartgestion.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smartgestion-dark.svg"><img src="assets/smartgestion-light.svg" width="100%" alt="SmartGestion: stock, sales and invoices for Moroccan parapharmacies, with its dashboard in Arabic"></picture></a>
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:soukainasbai77@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://linkedin.com/in/soukaina-sbai-6a6b1a206" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://soukaina-sbai.netlify.app/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
-</div>
+My own product, designed and built alone. It is a Windows app that helps a parapharmacy manage products, sales, purchasing and invoices. It works in French, Arabic and English, and keeps the shop's data on its own computer, so once you're signed in, the day's work doesn't depend on the internet.
 
- <hr/>
+<table>
+<tr>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stock-dark.svg"><img src="assets/stock-light.svg" width="100%" alt="Example: selling 5 units takes 3 from the batch expiring 02/27 and 2 from the one expiring 06/27"></picture></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/money-dark.svg"><img src="assets/money-light.svg" width="100%" alt="Example invoice: two lines and their VAT, each rounded to the centime, total 145.04 DH"></picture></td>
+</tr>
+<tr>
+<td valign="top"><b>First expired, first out.</b> Each sale takes from the batch that expires soonest. Cancel it, and the units go back to the batches they came from.</td>
+<td valign="top"><b>Totals that add up.</b> Every line is rounded to the centime before it is summed, so the total always matches what is printed.</td>
+</tr>
+</table>
 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
+**Built with** TypeScript, React, Rust, Tauri and SQLite. The app's code is private. [The website's code is public](https://github.com/soukaina258/SmartGestion-LadingPage).
