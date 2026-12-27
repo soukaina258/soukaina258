@@ -28,3 +28,5 @@
 </table>
 
 **Built with** TypeScript, React, Next.js, Tailwind CSS, Rust, Tauri, Supabase, PostgreSQL and SQLite.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg"><img src="assets/graph-light.svg" width="100%" alt="My GitHub contribution graph, rearranging itself to spell Soukaina"></picture>
