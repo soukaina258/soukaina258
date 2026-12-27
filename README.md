@@ -1,28 +1,30 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg"><img src="assets/signature-light.svg" width="100%" alt="Soukaina, spelled by eight product cartons that sort themselves by expiry date"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg"><img src="assets/signature-light.svg" width="100%" alt="Soukaina, with a line running through the name to three projects: SmartGestion, RollioCV and WizeScale"></picture>
 
-# Software that keeps the numbers right
+<h1 align="center">From first screen to working product.</h1>
 
-I'm Soukaina, a full-stack developer in Rabat, Morocco. I build business software end to end: the screens, the database, and the desktop app around them.
+<p align="center"><b>Full-stack developer, based in Rabat, Morocco.</b><br>I design and build web and desktop products, on my own and with teams.</p>
 
-<a href="https://soukainasbai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>&nbsp;
-<a href="https://www.linkedin.com/in/soukaina-sbai-6a6b1a206/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://smartgestion.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-site-dark.svg"><img src="assets/button-site-light.svg" height="36" alt="SmartGestion website"></picture></a>
+<p align="center">
+<a href="https://soukainasbai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-website-dark.svg"><img src="assets/button-website-light.svg" height="36" alt="Website"></picture></a>
+<a href="https://www.linkedin.com/in/soukaina-sbai-6a6b1a206/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+<a href="mailto:soukainasbai77@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="36" alt="Email"></picture></a>
+</p>
 
-## SmartGestion
+<a href="https://smartgestion.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smartgestion-dark.svg"><img src="assets/smartgestion-light.svg" width="100%" alt="SmartGestion: your business, in one place. Its dashboard shows revenue, expenses, orders and stock."></picture></a>
 
-<a href="https://smartgestion.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smartgestion-dark.svg"><img src="assets/smartgestion-light.svg" width="100%" alt="SmartGestion: stock, sales and invoices for Moroccan parapharmacies, with its dashboard in Arabic"></picture></a>
+**SmartGestion is my own management software for Moroccan businesses.** Sales, invoices, stock, purchasing and expenses live in one place, in French, Arabic and English. I designed and built the product and its website.
 
-My own product, designed and built alone. It is a Windows app that helps a parapharmacy manage products, sales, purchasing and invoices. It works in French, Arabic and English, and keeps the shop's data on its own computer, so once you're signed in, the day's work doesn't depend on the internet.
+**[Visit the website](https://smartgestion.vercel.app/)** · [See the website's code](https://github.com/soukaina258/SmartGestion-LadingPage)
 
 <table>
 <tr>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stock-dark.svg"><img src="assets/stock-light.svg" width="100%" alt="Example: selling 5 units takes 3 from the batch expiring 02/27 and 2 from the one expiring 06/27"></picture></td>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/money-dark.svg"><img src="assets/money-light.svg" width="100%" alt="Example invoice: two lines and their VAT, each rounded to the centime, total 145.04 DH"></picture></td>
+<td width="50%"><a href="https://wizescale.com/home"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wizescale-dark.svg"><img src="assets/wizescale-light.svg" width="100%" alt="WizeScale home page: Scale up your Meta Ads Wizely"></picture></a></td>
+<td width="50%"><a href="https://www.rolliocv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rollio-dark.svg"><img src="assets/rollio-light.svg" width="100%" alt="RollioCV home page, with a sample CV"></picture></a></td>
 </tr>
 <tr>
-<td valign="top"><b>First expired, first out.</b> Each sale takes from the batch that expires soonest. Cancel it, and the units go back to the batches they came from.</td>
-<td valign="top"><b>Totals that add up.</b> Every line is rounded to the centime before it is summed, so the total always matches what is printed.</td>
+<td valign="top"><b><a href="https://wizescale.com/home">WizeScale</a></b> · team project, in development<br>Shows advertisers what is wrong with their Meta Ads and what to fix. I built its blog and banner system.</td>
+<td valign="top"><b><a href="https://www.rolliocv.com">RollioCV</a></b> · team project<br>Keep one profile, then tailor your CV and cover letter to each job.</td>
 </tr>
 </table>
 
-**Built with** TypeScript, React, Rust, Tauri and SQLite. The app's code is private. [The website's code is public](https://github.com/soukaina258/SmartGestion-LadingPage).
+**Built with** TypeScript, React, Next.js, Tailwind CSS, Rust, Tauri, Supabase, PostgreSQL and SQLite.
