@@ -83,14 +83,14 @@ def draw(active, goal, t, word):
     X, Y = (lambda x: 2 + x * PITCH), (lambda r: 6 + r * PITCH)
     cell = lambda x, r, fill, extra="": f'<rect {extra}x="{X(x):.1f}" y="{Y(r):.1f}" width="{CELL}" height="{CELL}" rx="5" fill="{fill}"/>'
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 212" role="img" aria-label="{word}, written with my contribution graph">',
-         "<style>.m{animation:m 13s cubic-bezier(.65,0,.2,1) infinite both}@keyframes m{0%,14%{transform:translate(var(--x),var(--y));fill:var(--c)}"
+         "<style>.m{animation:m 9s cubic-bezier(.65,0,.2,1) infinite both}@keyframes m{0%,14%{transform:translate(var(--x),var(--y));fill:var(--c)}"
          f"26%,88%{{transform:none;fill:{t['word']}}}98%,100%{{transform:translate(var(--x),var(--y));fill:var(--c)}}}}"
-         ".f{opacity:0;animation:f 13s ease-in-out infinite both}@keyframes f{0%,14%{opacity:1}20%,92%{opacity:0}99%,100%{opacity:1}}"
-         ".n{animation:n 13s ease-in-out infinite both}@keyframes n{0%,16%{opacity:0}26%,88%{opacity:1}96%,100%{opacity:0}}"
+         ".f{opacity:0;animation:f 9s ease-in-out infinite both}@keyframes f{0%,14%{opacity:1}20%,92%{opacity:0}99%,100%{opacity:1}}"
+         ".n{animation:n 9s ease-in-out infinite both}@keyframes n{0%,16%{opacity:0}26%,88%{opacity:1}96%,100%{opacity:0}}"
          "@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>"]
     s += [cell(x, r, t["empty"]) for x in range(COLS) for r in range(7)]
     for i, (x, r, l) in enumerate(active):
-        delay = f"animation-delay:{x * .018:.2f}s"
+        delay = f"animation-delay:{x * .012:.2f}s"
         if i in pairs:
             tx, tr = goal[pairs[i]]
             s.append(cell(tx, tr, t["word"], f'class="m" style="--x:{(x - tx) * PITCH:.1f}px;--y:{(r - tr) * PITCH:.1f}px;--c:{t["levels"][l - 1]};{delay}" '))
