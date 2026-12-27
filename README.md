@@ -22,8 +22,8 @@
 <td width="50%"><a href="https://www.rolliocv.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rollio-dark.svg"><img src="assets/rollio-light.svg" width="100%" alt="RollioCV home page, with a sample CV"></picture></a></td>
 </tr>
 <tr>
-<td valign="top"><b><a href="https://wizescale.com/home">WizeScale</a></b> · team project, in development<br>Shows advertisers what is wrong with their Meta Ads and what to fix. I built its blog and banner system.</td>
-<td valign="top"><b><a href="https://www.rolliocv.com">RollioCV</a></b> · team project<br>Keep one profile, then tailor your CV and cover letter to each job.</td>
+<td valign="top"><b><a href="https://wizescale.com/home">WizeScale</a></b> · Meta Ads analysis, in development<br>Connects to a Meta Ads account, scores its health, and shows what is wrong and how to fix it. I built its blog and banner system.</td>
+<td valign="top"><b><a href="https://www.rolliocv.com">RollioCV</a></b> · AI CV maker<br>Helps job seekers keep one master profile, tailor a CV and cover letter to each job, and prepare for interviews.</td>
 </tr>
 </table>
 
